@@ -1,0 +1,4 @@
+# Optional dependencies for real RGB image detection.
+# Install separately from the core simulation requirements.
+opencv-python>=4.9
+ultralytics>=8.3

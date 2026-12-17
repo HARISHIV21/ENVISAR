@@ -1,0 +1,35 @@
+{
+  "source_image": "images/real_rgb/view_2_alternate.jpeg",
+  "image_width": 864,
+  "image_height": 1536,
+  "class_filter": "bottle",
+  "detections": [
+    {
+      "index": 0,
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.8607795834541321,
+      "bbox_xyxy": [
+        127.7,
+        255.69,
+        472.03,
+        1315.87
+      ],
+      "bbox_area_px": 365050.93
+    },
+    {
+      "index": 8,
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.06988688558340073,
+      "bbox_xyxy": [
+        618.35,
+        733.07,
+        771.48,
+        1305.11
+      ],
+      "bbox_area_px": 87600.34
+    }
+  ],
+  "interpretation_note": "2D image detections only. Bounding-box area/confidence are not metric 3D visibility or proof of same-instance association."
+}

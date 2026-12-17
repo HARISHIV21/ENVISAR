@@ -1,0 +1,14 @@
+# Main experiment settings. The simulator currently uses deterministic built-in scenes.
+seed: 21
+camera:
+  width: 640
+  height: 480
+  horizontal_fov_deg: 70
+  max_depth_m: 8.0
+planner:
+  candidate_count: 16
+  max_travel_m: 3.0
+  travel_cost_weight: 0.12
+experiment:
+  repeats: 20
+  output_dir: results

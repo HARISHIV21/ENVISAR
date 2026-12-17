@@ -1,0 +1,38 @@
+{
+  "fixed": {
+    "trials": 5,
+    "confirmed": 0,
+    "contradicted": 0,
+    "unresolved": 5,
+    "mean_travel_distance_m": 0.0,
+    "mean_planning_time_ms": 0.0,
+    "mean_second_view_visibility": 0.394
+  },
+  "predefined": {
+    "trials": 5,
+    "confirmed": 0,
+    "contradicted": 0,
+    "unresolved": 5,
+    "mean_travel_distance_m": 0.696,
+    "mean_planning_time_ms": 0.0,
+    "mean_second_view_visibility": 0.4
+  },
+  "geometric": {
+    "trials": 5,
+    "confirmed": 0,
+    "contradicted": 0,
+    "unresolved": 5,
+    "mean_travel_distance_m": 3.336,
+    "mean_planning_time_ms": 373.24,
+    "mean_second_view_visibility": 1.0
+  },
+  "semantic": {
+    "trials": 5,
+    "confirmed": 5,
+    "contradicted": 0,
+    "unresolved": 0,
+    "mean_travel_distance_m": 4.481,
+    "mean_planning_time_ms": 373.24,
+    "mean_second_view_visibility": 1.0
+  }
+}

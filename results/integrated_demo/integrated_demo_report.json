@@ -1,0 +1,375 @@
+{
+  "scope": {
+    "rgb_track": "Real RGB image processed by OpenCV and YOLO; 2D detections only.",
+    "planning_track": "Existing synthetic 3D scene; candidate positions, visibility and travel cost are simulated.",
+    "integration_boundary": "The RGB detection is not converted into metric 3D coordinates. A calibrated RGB-D/depth source and camera pose are required for that connection."
+  },
+  "input_image": "images/real_rgb/view_2_alternate.jpeg",
+  "detection_count": 2,
+  "annotated_image": "/Users/harish/Desktop/NBV_project_CESI_integrated/results/integrated_demo/rgb_detection/view_2_alternate_detections.jpg",
+  "detection_json": "/Users/harish/Desktop/NBV_project_CESI_integrated/results/integrated_demo/rgb_detection/view_2_alternate_detections.json",
+  "planner": {
+    "travel_weight": 0.12,
+    "max_travel_m": 4.8,
+    "feasible_candidate_count": 16,
+    "candidate_count": 24,
+    "rankings": {
+      "geometric": [
+        {
+          "rank": 1,
+          "position_xz_m": [
+            -1.732,
+            -1.732
+          ],
+          "travel_distance_m": 2.147,
+          "visibility_benefit": 0.95,
+          "distance_penalty": 0.2576,
+          "final_score": 0.6924
+        },
+        {
+          "rank": 2,
+          "position_xz_m": [
+            -1.225,
+            -2.122
+          ],
+          "travel_distance_m": 2.766,
+          "visibility_benefit": 1.0,
+          "distance_penalty": 0.332,
+          "final_score": 0.668
+        },
+        {
+          "rank": 3,
+          "position_xz_m": [
+            -0.634,
+            -2.367
+          ],
+          "travel_distance_m": 3.346,
+          "visibility_benefit": 1.0,
+          "distance_penalty": 0.4016,
+          "final_score": 0.5984
+        },
+        {
+          "rank": 4,
+          "position_xz_m": [
+            0.0,
+            -2.45
+          ],
+          "travel_distance_m": 3.873,
+          "visibility_benefit": 1.0,
+          "distance_penalty": 0.4648,
+          "final_score": 0.5352
+        },
+        {
+          "rank": 5,
+          "position_xz_m": [
+            -2.122,
+            -1.225
+          ],
+          "travel_distance_m": 1.507,
+          "visibility_benefit": 0.7,
+          "distance_penalty": 0.1809,
+          "final_score": 0.5191
+        },
+        {
+          "rank": 6,
+          "position_xz_m": [
+            -2.367,
+            0.634
+          ],
+          "travel_distance_m": 0.896,
+          "visibility_benefit": 0.625,
+          "distance_penalty": 0.1076,
+          "final_score": 0.5174
+        },
+        {
+          "rank": 7,
+          "position_xz_m": [
+            -2.122,
+            1.225
+          ],
+          "travel_distance_m": 1.507,
+          "visibility_benefit": 0.65,
+          "distance_penalty": 0.1809,
+          "final_score": 0.4691
+        },
+        {
+          "rank": 8,
+          "position_xz_m": [
+            0.634,
+            -2.367
+          ],
+          "travel_distance_m": 4.337,
+          "visibility_benefit": 0.7,
+          "distance_penalty": 0.5204,
+          "final_score": 0.1796
+        },
+        {
+          "rank": 9,
+          "position_xz_m": [
+            -2.367,
+            -0.634
+          ],
+          "travel_distance_m": 0.896,
+          "visibility_benefit": 0.225,
+          "distance_penalty": 0.1076,
+          "final_score": 0.1174
+        },
+        {
+          "rank": 10,
+          "position_xz_m": [
+            -1.732,
+            1.732
+          ],
+          "travel_distance_m": 2.147,
+          "visibility_benefit": 0.375,
+          "distance_penalty": 0.2576,
+          "final_score": 0.1174
+        },
+        {
+          "rank": 11,
+          "position_xz_m": [
+            0.0,
+            2.45
+          ],
+          "travel_distance_m": 3.873,
+          "visibility_benefit": 0.5,
+          "distance_penalty": 0.4648,
+          "final_score": 0.0352
+        },
+        {
+          "rank": 12,
+          "position_xz_m": [
+            -2.45,
+            -0.0
+          ],
+          "travel_distance_m": 0.55,
+          "visibility_benefit": 0.1,
+          "distance_penalty": 0.066,
+          "final_score": 0.034
+        },
+        {
+          "rank": 13,
+          "position_xz_m": [
+            0.634,
+            2.367
+          ],
+          "travel_distance_m": 4.337,
+          "visibility_benefit": 0.55,
+          "distance_penalty": 0.5204,
+          "final_score": 0.0296
+        },
+        {
+          "rank": 14,
+          "position_xz_m": [
+            1.225,
+            -2.122
+          ],
+          "travel_distance_m": 4.728,
+          "visibility_benefit": 0.4688,
+          "distance_penalty": 0.5673,
+          "final_score": -0.0986
+        },
+        {
+          "rank": 15,
+          "position_xz_m": [
+            -1.225,
+            2.122
+          ],
+          "travel_distance_m": 2.766,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.332,
+          "final_score": -0.332
+        },
+        {
+          "rank": 16,
+          "position_xz_m": [
+            -0.634,
+            2.367
+          ],
+          "travel_distance_m": 3.346,
+          "visibility_benefit": 0.0625,
+          "distance_penalty": 0.4016,
+          "final_score": -0.3391
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "position_xz_m": [
+            0.634,
+            2.367
+          ],
+          "travel_distance_m": 4.337,
+          "visibility_benefit": 1.0,
+          "distance_penalty": 0.5204,
+          "final_score": 0.4796
+        },
+        {
+          "rank": 2,
+          "position_xz_m": [
+            -2.45,
+            -0.0
+          ],
+          "travel_distance_m": 0.55,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.066,
+          "final_score": -0.066
+        },
+        {
+          "rank": 3,
+          "position_xz_m": [
+            -2.367,
+            -0.634
+          ],
+          "travel_distance_m": 0.896,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.1076,
+          "final_score": -0.1076
+        },
+        {
+          "rank": 4,
+          "position_xz_m": [
+            -2.367,
+            0.634
+          ],
+          "travel_distance_m": 0.896,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.1076,
+          "final_score": -0.1076
+        },
+        {
+          "rank": 5,
+          "position_xz_m": [
+            -2.122,
+            -1.225
+          ],
+          "travel_distance_m": 1.507,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.1809,
+          "final_score": -0.1809
+        },
+        {
+          "rank": 6,
+          "position_xz_m": [
+            -2.122,
+            1.225
+          ],
+          "travel_distance_m": 1.507,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.1809,
+          "final_score": -0.1809
+        },
+        {
+          "rank": 7,
+          "position_xz_m": [
+            -1.732,
+            -1.732
+          ],
+          "travel_distance_m": 2.147,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.2576,
+          "final_score": -0.2576
+        },
+        {
+          "rank": 8,
+          "position_xz_m": [
+            -1.732,
+            1.732
+          ],
+          "travel_distance_m": 2.147,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.2576,
+          "final_score": -0.2576
+        },
+        {
+          "rank": 9,
+          "position_xz_m": [
+            0.0,
+            2.45
+          ],
+          "travel_distance_m": 3.873,
+          "visibility_benefit": 0.1531,
+          "distance_penalty": 0.4648,
+          "final_score": -0.3117
+        },
+        {
+          "rank": 10,
+          "position_xz_m": [
+            -1.225,
+            -2.122
+          ],
+          "travel_distance_m": 2.766,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.332,
+          "final_score": -0.332
+        },
+        {
+          "rank": 11,
+          "position_xz_m": [
+            -1.225,
+            2.122
+          ],
+          "travel_distance_m": 2.766,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.332,
+          "final_score": -0.332
+        },
+        {
+          "rank": 12,
+          "position_xz_m": [
+            -0.634,
+            -2.367
+          ],
+          "travel_distance_m": 3.346,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.4016,
+          "final_score": -0.4016
+        },
+        {
+          "rank": 13,
+          "position_xz_m": [
+            -0.634,
+            2.367
+          ],
+          "travel_distance_m": 3.346,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.4016,
+          "final_score": -0.4016
+        },
+        {
+          "rank": 14,
+          "position_xz_m": [
+            0.0,
+            -2.45
+          ],
+          "travel_distance_m": 3.873,
+          "visibility_benefit": 0.034,
+          "distance_penalty": 0.4648,
+          "final_score": -0.4308
+        },
+        {
+          "rank": 15,
+          "position_xz_m": [
+            0.634,
+            -2.367
+          ],
+          "travel_distance_m": 4.337,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.5204,
+          "final_score": -0.5204
+        },
+        {
+          "rank": 16,
+          "position_xz_m": [
+            1.225,
+            -2.122
+          ],
+          "travel_distance_m": 4.728,
+          "visibility_benefit": 0.0,
+          "distance_penalty": 0.5673,
+          "final_score": -0.5673
+        }
+      ]
+    }
+  }
+}
